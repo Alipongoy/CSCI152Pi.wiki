@@ -1,6 +1,6 @@
 1. <a href="#frontEnd">FrontEnd</a>
 1. <a href="#backEnd">BackEnd</a>
-1. <a href="HARDWARE">Hardware</a>
+1. <a href="#hardware">BackEnd</a>
 
 <a name="frontEnd" />
 
@@ -22,7 +22,7 @@ Node.js is our server technology that allows us to use JavaScript to write the b
 
 Express.js is our framework. The best part about Express.js is that it is a minimalist framework. It does virtually nothing for you so you are more likely to understand how your code is functioning under the hood. It is a great first framework for those trying to get into web development.
 
-<a name="HARDWARE" />
+<a name="hardware" />
 
 ## HARDWARE: Raspberry Pi
 ![](https://www.raspberrypi.org/app/uploads/2017/06/Powered-by-Raspberry-Pi-Logo_Outline-Colour-Screen-500x153.png)
