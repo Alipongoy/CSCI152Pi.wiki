@@ -1,1 +1,1 @@
-sample
+Use one Pi as the webserver and then a Pi zeros attached to the sensors.
