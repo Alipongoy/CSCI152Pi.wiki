@@ -1,6 +1,6 @@
 1. <a href="#frontEnd">FrontEnd</a>
 1. <a href="#backEnd">BackEnd</a>
-1. <a href="#hardware">BackEnd</a>
+1. <a href="#hardware">Hardware</a>
 
 <a name="frontEnd" />
 
