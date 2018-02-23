@@ -4,7 +4,7 @@
 
 <a name="introduction"/>
 
-##1 **Introduction**
+## 1 Introduction
 Found in this section is an outline of the requirements document. This sections provides a description of the document and  lists a table of terms along with their description.
 
 ###1.1 Purpose
@@ -12,9 +12,9 @@ This document provides a thorough description of the Parking Simulation System (
 
 <a name="characteristics"/>
 
-##2 System characteristics
+## 2 System characteristics
 This section provides a 
 
 <a name="requirements"/>
 
-##3 System requirements
+## 3 System requirements
