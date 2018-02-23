@@ -7,7 +7,7 @@
 ## 1 Introduction
 Found in this section is an outline of the requirements document. This sections provides a description of the document and  lists a table of terms along with their description.
 
-###1.1 Purpose
+### 1.1 Purpose
 This document provides a thorough description of the Parking Simulation System (PSS). Sections below provide a more in-depth description of the system.
 
 <a name="characteristics"/>
