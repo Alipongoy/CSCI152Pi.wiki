@@ -4,7 +4,7 @@
 
 <a name="introduction"/>
 
-##1 Introduction
+##1 **Introduction**
 Found in this section is an outline of the requirements document. This sections provides a description of the document and  lists a table of terms along with their description.
 
 ###1.1 Purpose
