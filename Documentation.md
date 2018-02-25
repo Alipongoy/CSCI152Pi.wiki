@@ -13,7 +13,7 @@ This document provides a thorough description of the Parking Simulation System (
 <a name="characteristics"/>
 
 ## 2 System characteristics
-This section provides a 
+![](https://i.imgur.com/Lyhxr7i.png)
 
 <a name="requirements"/>
 
