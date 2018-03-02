@@ -8,7 +8,7 @@
 Found in this section is an overview and description of the document along with a table of terms used in throughout the document along with their definitions.
 
 ### 1.1 Purpose
-This document provides a thorough description of the Parking Simulation System (PSS). Sections 2 and 3 below provide a more in-depth description of the system.
+This document provides a thorough description of the Parking Simulation System (PSS). Below, sections 2 and 3, provide a more in-depth description of the system.
 
 ### 1.2 Terms Used
 
@@ -19,9 +19,9 @@ This document provides a thorough description of the Parking Simulation System (
 ## 2 System characteristics
 
 ### 2.1 System Overview
-The Parking Simulation System is intended to allow for easy management of large parking lots and provide users with a visual representation of them in an effort to simplify and expedite the parking process.
+The Parking Simulation System is intended to allow for easy management of large parking lots and provide users with a visual representation of them in order to simplify and expedite the parking process.
 
-The PSS uses various ultrasonic (HC-SR04) sensors to detect available and unavailable parking spaces. Information sent from the sensors is then processed by a Raspberry Pi 3. This information is then forwarded to a server (Pi Zero) and sent to a web application which, in turn, graphically displays the parking lot to the user. Users can also reserve available parking spaces which will be marked as unavailable by the system.
+The PSS uses various ultrasonic (HC-SR04) sensors to detect available and unavailable parking spaces. Information sent from the sensors is processed by a Raspberry Pi 3. This information is then forwarded to a server (Pi Zero) and sent to a web application which, in turn, graphically displays the parking lot to the user. Users can also reserve available parking spaces which will be marked as unavailable by the system.
 
 ![](https://i.imgur.com/Lyhxr7i.png)
 
@@ -38,8 +38,25 @@ Following are constraints to which the system is limited:
 ## 3 System requirements
 This section lists all of the system's functional and non functional requirements including a description, rational, and dependency (if applicable).
 
-**FID: FR1**
-Name: Calculate distance
-DESC: The system must calculate distance readings from the sensor data
-RAT: To determine if a vehicle is in the parking spot
+#### 3.1.1 Functional requirement 1
 
+**FID: FR1**<br/>
+Name: Calculate distance<br/>
+DESC: The system must calculate distance readings from the sensor input.<br/>
+RAT: To determine if a vehicle is in the parking space
+#### 3.1.2 Functional requirement 2
+
+**FID: FR2**<br/>
+Name: Is spot taken<br/>
+DESC: If a parking space is taken by a vehicle, the system must be able to detect it. It must do so by first determining distance via the sensors:<br/>
+* If the distance is less than 1 meter then the space is occupied (unavailable).
+* Otherwise, the space is available.
+RAT: In order to detect which parking spaces are available and unavailable.<br/>
+DEP: FR1
+#### 3.1.2 Functional requirement 2
+
+**FID: FR3**<br/>
+Name: Toggle LED<br/>
+DESC: Should a parking space be available, the system must display a green light to the user. If it is unavailable, then a red light must be displayed.
+RAT: In order to give users a simple visual cue.<br/>
+DEP: FR2
