@@ -5,19 +5,23 @@
 <a name="introduction"/>
 
 ## 1 Introduction
-Found in this section is an outline of the requirements document. This sections provides a description of the document and  lists a table of terms along with their description.
+Found in this section is an overview and description of the document along with a table of terms used in throughout the document along with their definitions.
 
 ### 1.1 Purpose
-This document provides a thorough description of the Parking Simulation System (PSS). Sections below provide a more in-depth description of the system.
+This document provides a thorough description of the Parking Simulation System (PSS). Sections 2 and 3 below provide a more in-depth description of the system.
+
+### 1.2 Terms Used
+
+![](https://i.imgur.com/HEJOkHo.png)
 
 <a name="characteristics"/>
 
 ## 2 System characteristics
 
-### 2.1 Product Overview
-The Parking Simulation System is intended to provide users with a visual representation a parking in order to simplify and expedite the parking process.
+### 2.1 System Overview
+The Parking Simulation System is intended to allow for easy management of large parking lots and provide users with a visual representation of them in an effort to simplify and expedite the parking process.
 
-The PSS uses various ultrasonic (HC-SR04) sensors to detect available and unavailable parking spaces. Information sent from the sensors is then processed by a Raspberry Pi 3. This information is then sent to a web application which, in turn, graphically displays the parking lot to the user.
+The PSS uses various ultrasonic (HC-SR04) sensors to detect available and unavailable parking spaces. Information sent from the sensors is then processed by a Raspberry Pi 3. This information is then forwarded to a server (Pi Zero) and sent to a web application which, in turn, graphically displays the parking lot to the user. Users can also reserve available parking spaces which will be marked as unavailable by the system.
 
 ![](https://i.imgur.com/Lyhxr7i.png)
 
