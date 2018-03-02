@@ -25,6 +25,21 @@ The PSS uses various ultrasonic (HC-SR04) sensors to detect available and unavai
 
 ![](https://i.imgur.com/Lyhxr7i.png)
 
+### 2.3 System Functionality
+
+### 2.4 System Constraints
+Following are constraints to which the system is limited:
+* Sensors must be positioned in the right location with respect to the vehicles to ensure proper readings.
+* Internet connection must be available to the Pis.
+* Users must have internet connection when accessing the application.
+
 <a name="requirements"/>
 
 ## 3 System requirements
+This section lists all of the system's functional and non functional requirements including a description, rational, and dependency (if applicable).
+
+**FID: FR1**
+Name: Calculate distance
+DESC: The system must calculate distance readings from the sensor data
+RAT: To determine if a vehicle is in the parking spot
+
