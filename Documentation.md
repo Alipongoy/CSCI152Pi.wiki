@@ -21,12 +21,11 @@ This document provides a thorough description of the Parking Simulation System (
 ### 2.1 System Overview
 The Parking Simulation System is intended to allow for easy management of large parking lots and provide users with a visual representation of them in order to simplify and expedite the parking process.
 
-The PSS uses various ultrasonic (HC-SR04) sensors to detect available and unavailable parking spaces. Information sent from the sensors is processed by a Raspberry Pi 3. This information is then forwarded to a server (Pi Zero) and sent to a web application which, in turn, graphically displays the parking lot to the user. Users can also reserve available parking spaces which will be marked as unavailable by the system.
+### 2.3 System Functionality
+The PSS uses various ultrasonic (HC-SR04) sensors to detect available and unavailable parking spaces. Information sent from the sensors will be processed by a Raspberry Pi 3. This information will be forwarded to a server (Pi Zero) and sent to a web application which, in turn, will graphically display the parking lot to the user by utilizing a Google API. Users can also reserve available parking spaces which will be marked as unavailable by the system.
 
 ![](https://i.imgur.com/Lyhxr7i.png)
 ###### Figure 1-Communication Flow 
-
-### 2.3 System Functionality
 
 ### 2.4 System Constraints
 Following are constraints to which the system is limited:
