@@ -41,22 +41,21 @@ This section lists all of the system's functional and non functional requirement
 #### 3.1.1 Functional requirement 1
 
 **FID: FR1**<br/>
-Name: Calculate distance<br/>
-DESC: The system must calculate distance readings from the sensor input.<br/>
+Name: Take an Image<br/>
+DESC: The system must take an image to be used for image subtraction.<br/>
 RAT: To determine if a vehicle is in the parking space
 #### 3.1.2 Functional requirement 2
 
 **FID: FR2**<br/>
 Name: Is spot taken<br/>
-DESC: If a parking space is taken by a vehicle, the system must be able to detect it. It must do so by first determining distance via the sensors:<br/>
-* If the distance is less than 1 meter then the space is occupied (unavailable).
-* Otherwise, the space is available.
+DESC: If a parking space is taken by a vehicle, the system must be able to detect it. It must do so by first determining the change in an image:<br/>
+* After image subtraction the resulting image will be scanned in certain squares pixel by pixel to determine if available or unavailable.
 RAT: In order to detect which parking spaces are available and unavailable.<br/>
 DEP: FR1
 #### 3.1.2 Functional requirement 2
 
 **FID: FR3**<br/>
-Name: Toggle LED<br/>
-DESC: Should a parking space be available, the system must display a green light to the user. If it is unavailable, then a red light must be displayed.
-RAT: In order to give users a simple visual cue.<br/>
+Name: Send data to Webserver<br/>
+DESC: Should a parking space be available or unavailable , the system must transmit this data to our web server hosted by a secondary Pi, to be used for displaying the data.
+RAT: to transmit data to our web server.<br/>
 DEP: FR2
