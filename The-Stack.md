@@ -1,18 +1,19 @@
-1. <a href="#frontEnd">FrontEnd</a>
-1. <a href="#backEnd">BackEnd</a>
+1. <a href="#Website frontEnd">Website frontEnd</a>
+1. <a href="#Website backEnd">Website backEnd</a>
 1. <a href="#hardware">Hardware</a>
+1. <a href="#backEnd">backEnd</a>
 
-<a name="frontEnd" />
+<a name="Website frontEnd" />
 
-## FRONT-END: CSS3, HTML5, & JavaScript
+## Website FRONT-END: CSS3, HTML5, & JavaScript
 
 ![](https://i.pinimg.com/originals/68/38/43/683843d451f6eabfa2eb14f6d50a9b7a.jpg)
 
 We are using the industry standard of HTML / CSS / JavaScript. HTML is our skeleton, CSS is our skin, and JavaScript is our muscle.
 
-<a name="backEnd" />
+<a name="Website backEnd" />
 
-## BACK-END: MongoDB, Express.js, Node.js
+## Website BACK-END: MongoDB, Express.js, Node.js
 
 ![](https://trainingprdcdnendpoint.azureedge.net/Images/nodejs-520.jpg)
 
@@ -23,6 +24,9 @@ Node.js is our server technology that allows us to use JavaScript to write the b
 Express.js is our framework. The best part about Express.js is that it is a minimalist framework. It does virtually nothing for you so you are more likely to understand how your code is functioning under the hood. It is a great first framework for those trying to get into web development.
 
 <a name="hardware" />
-
 ## HARDWARE: Raspberry Pi
 ![](https://www.raspberrypi.org/app/uploads/2017/06/Powered-by-Raspberry-Pi-Logo_Outline-Colour-Screen-500x153.png)
+<a name="backEnd"/>
+## BACKEND: Python, CV2
+![](https://www.python.org/static/opengraph-icon-200x200.png)
+![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/OpenCV_Logo_with_text_svg_version.svg/1200px-OpenCV_Logo_with_text_svg_version.svg.png)
