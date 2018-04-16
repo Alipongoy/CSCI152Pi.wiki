@@ -24,9 +24,12 @@ Node.js is our server technology that allows us to use JavaScript to write the b
 Express.js is our framework. The best part about Express.js is that it is a minimalist framework. It does virtually nothing for you so you are more likely to understand how your code is functioning under the hood. It is a great first framework for those trying to get into web development.
 
 <a name="hardware" />
+
 ## HARDWARE: Raspberry Pi
 ![](https://www.raspberrypi.org/app/uploads/2017/06/Powered-by-Raspberry-Pi-Logo_Outline-Colour-Screen-500x153.png)
+
 <a name="backEnd"/>
+
 ## BACKEND: Python, CV2
 ![](https://www.python.org/static/opengraph-icon-200x200.png)
 ![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/OpenCV_Logo_with_text_svg_version.svg/1200px-OpenCV_Logo_with_text_svg_version.svg.png)
