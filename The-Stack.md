@@ -31,5 +31,5 @@ Express.js is our framework. The best part about Express.js is that it is a mini
 <a name="backEnd"/>
 
 ## BACKEND: Python, CV2
-![](https://www.python.org/static/opengraph-icon-200x200.png)
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/OpenCV_Logo_with_text_svg_version.svg/1200px-OpenCV_Logo_with_text_svg_version.svg.png)
+![](https://sempreupdate.com.br/wp-content/uploads/2016/12/sempreupdate-email-phyton-1.png)
+![](http://static.wixstatic.com/media/7b913d_713ba648c7f74388ae399289903de227~mv2.png/v1/fill/w_435,h_384,al_c,lg_1/7b913d_713ba648c7f74388ae399289903de227~mv2.png)
