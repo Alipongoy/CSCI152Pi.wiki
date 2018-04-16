@@ -28,8 +28,11 @@ Express.js is our framework. The best part about Express.js is that it is a mini
 ## HARDWARE: Raspberry Pi
 ![](https://www.raspberrypi.org/app/uploads/2017/06/Powered-by-Raspberry-Pi-Logo_Outline-Colour-Screen-500x153.png)
 
+Raspberry Pi's are quite powerful hardware and supply a good base for many applications. We intend to use one Raspberry Pi's as a web server, to receive data and update our website with this new information. Also we intend to use a second raspberry pi as a platform for our camera to send data to our web server after camera subtraction has been preformed. 
+
 <a name="backEnd"/>
 
 ## BACKEND: Python, CV2
-![](https://sempreupdate.com.br/wp-content/uploads/2016/12/sempreupdate-email-phyton-1.png)
-![](http://static.wixstatic.com/media/7b913d_713ba648c7f74388ae399289903de227~mv2.png/v1/fill/w_435,h_384,al_c,lg_1/7b913d_713ba648c7f74388ae399289903de227~mv2.png)
+![](http://1.bp.blogspot.com/-QSMSic3f_j8/TbwFSb4fJAI/AAAAAAAAAKk/zMNELOGe1_E/s1600/logoweblarge640_480.png)
+
+We are using Python and Open CV as our back end for our camera.
