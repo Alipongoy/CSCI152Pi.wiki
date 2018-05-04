@@ -58,7 +58,7 @@ DEP: FR1
 
 **FID: FR3**<br/>
 Name: Resize Image<br/>
-DESC: The image must be resized in order to be displayed properly. Default resizing size is 720 X 540.
+DESC: The image must be resized in order to be displayed properly. Default resizing size is 720 X 540.<br/>
 RAT: In order to properly view the show image window.<br/>
 DEP: FR2
 #### 3.1.4 Functional requirement 4
@@ -70,30 +70,43 @@ DESC: The file containing the parking spaces (.json file) must be opened and its
 
 **FID: FR5**<br/>
 Name: Create parking spaces<br/>
-DESC: Using the parking space list, the system must generate instances of a parking space with its appropriate coordinates, space number, lot number, general ID, and taken status.
+DESC: Using the parking space list, the system must generate instances of a parking space with its appropriate coordinates, space number, lot number, general ID, and taken status.<br/>
 RAT: In order to accurately determine where each parking space is located.<br/>
 DEP: FR4
 #### 3.1.6 Functional requirement 6
 
 **FID: FR6**<br/>
 Name: Create polygons<br/>
-DESC: Create polygons based on coordinates provided for each parking space.<br/>
-RAT: In order to determine the area that must be examined for each parking space.
+DESC: Polygons must be created based on coordinates provided for each parking space.<br/>
+RAT: In order to display polygons over each parking space.<br/>
 DEP: FR5
 #### 3.1.7 Functional requirement 7
 
 **FID: FR7**<br/>
-Name: Set parking<br/>
-DESC: Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasaaaaaa.<br/>
-DEP: FR6
+Name: Detect edges<br/>
+DESC: For each parking space in parking list, the edges must be detected.<br/>
+RAT: In order to determine the area that must be examined for each parking space.<br/>
+DEP: FR5
 #### 3.1.8 Functional requirement 8
 
 **FID: FR8**<br/>
+Name: Set parking<br/>
+DESC: Each parking space's isOpen attribute must be set to either true or false (open or taken).<br/>
+DEP: FR7
+#### 3.1.9 Functional requirement 9
+
+**FID: FR9**<br/>
 Name: Check parking<br/>
 DESC: For all parking spaces in the parking list, the system must determine if a parking space is available or unavailable.
 RAT: In order to determine if a parking space is empty or in use.<br/>
-DEP: FR7
-#### 3.1.9 Functional requirement 9
+DEP: FR8
+#### 3.1.10 Functional requirement 10
+
+**FID: FR10**<br/>
+Name: Push to front-end.<br/>
+DESC: Parking spaces space, lot, genId, and isOpen attributes must be pushed to the front-end.
+RAT: In order to determine if a parking space is empty or in use.<br/>
+DEP: FR9
 
 
 
