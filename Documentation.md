@@ -12,7 +12,7 @@ This document provides a thorough description of the Parking Detection System (P
 
 ### 1.2 Terms Used
 
-![](https://i.imgur.com/HEJOkHo.png)
+![](https://s9.postimg.cc/rd5d0pkyn/table_Pi.png)
 
 <a name="characteristics"/>
 
