@@ -83,7 +83,7 @@ DEP: FR5
 #### 3.1.7 Functional requirement 7
 
 **FID: FR7**<br/>
-Name: Determine if space is available or unavailable<br/>
+Name: Set parking<br/>
 DESC: Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasaaaaaa.<br/>
 DEP: FR6
 #### 3.1.8 Functional requirement 8
