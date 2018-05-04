@@ -8,7 +8,7 @@
 Found in this section is an overview and description of the document along with a table of terms used in throughout the document along with their definitions.
 
 ### 1.1 Purpose
-This document provides a thorough description of the Parking Simulation System (PSS). Below, sections 2 and 3, provide a more in-depth description of the system.
+This document provides a thorough description of the Parking Detection System (PDS). Below, sections 2 and 3, provide a more in-depth description of the system.
 
 ### 1.2 Terms Used
 
@@ -22,15 +22,18 @@ This document provides a thorough description of the Parking Simulation System (
 The Parking Simulation System is intended to allow for easy management of large parking lots and provide users with a visual representation of them in order to simplify and expedite the parking process.
 
 ### 2.3 System Functionality
-The PSS uses various ultrasonic (HC-SR04) sensors to detect available and unavailable parking spaces. Information sent from the sensors will be processed by a Raspberry Pi 3. This information will be forwarded to a server (Pi Zero) and sent to a web application which, in turn, will graphically display the parking lot to the user by utilizing a Google API. Users can also reserve available parking spaces which will be marked as unavailable by the system.
+The PDS uses an Arducam (OV5647) to detect available and unavailable parking spaces. Images obtained from the camera along with specific information about the location of each parking space will be processed by a Raspberry Pi 3 to determine if a parking space is available or unavailable. This information will then be forwarded to a web application which, in turn, will graphically display the parking lot to the user by utilizing a Google API.
 
 ![](https://i.imgur.com/Lyhxr7i.png)
 ###### Figure 1-Communication Flow 
 
 ### 2.4 System Constraints
 Following are constraints to which the system is limited:
-* Sensors must be positioned in the right location with respect to the vehicles to ensure proper readings.
-* Internet connection must be available to the Pis.
+* The camera must be positioned in the right location with respect to the vehicles to ensure proper readings.
+* Objects, other than vehicles, that are inside a parking space may give an incorrect 'isOpen' status.
+* Coordinates for all parking spaces must be predefined.
+* The list of parking spaces must be provided in a .json file.
+* Internet connection must be available to the Pi.
 * Users must have internet connection when accessing the application.
 
 <a name="requirements"/>
@@ -42,20 +45,57 @@ This section lists all of the system's functional and non functional requirement
 
 **FID: FR1**<br/>
 Name: Take an Image<br/>
-DESC: The system must take an image to be used for image subtraction.<br/>
-RAT: To determine if a vehicle is in the parking space
+DESC: The system must continuously take an image of the parking lot.<br/>
+RAT: To use the image as reference.
 #### 3.1.2 Functional requirement 2
 
 **FID: FR2**<br/>
-Name: Is spot taken<br/>
-DESC: If a parking space is taken by a vehicle, the system must be able to detect it. It must do so by first determining the change in an image:<br/>
-* After image subtraction the resulting image will be scanned in certain squares pixel by pixel to determine if available or unavailable.
-RAT: In order to detect which parking spaces are available and unavailable.<br/>
+Name: Load image<br/>
+DESC: In order too be able to detect the parking space, an image of the parking lot must be loaded.<br/>
+RAT: In order to use the system.<br/>
 DEP: FR1
-#### 3.1.2 Functional requirement 2
+#### 3.1.3 Functional requirement 3
 
 **FID: FR3**<br/>
-Name: Send data to Webserver<br/>
-DESC: Should a parking space be available or unavailable , the system must transmit this data to our web server hosted by a secondary Pi, to be used for displaying the data.
-RAT: to transmit data to our web server.<br/>
+Name: Resize Image<br/>
+DESC: The image must be resized in order to be displayed properly. Default resizing size is 720 X 540.
+RAT: In order to properly view the show image window.<br/>
 DEP: FR2
+#### 3.1.4 Functional requirement 4
+
+**FID: FR4**<br/>
+Name: Extract parking space list<br/>
+DESC: The file containing the parking spaces (.json file) must be opened and its contents must be extracted.<br/>
+#### 3.1.5 Functional requirement 5
+
+**FID: FR5**<br/>
+Name: Create parking spaces<br/>
+DESC: Using the parking space list, the system must generate instances of a parking space with its appropriate coordinates, space number, lot number, general ID, and taken status.
+RAT: In order to accurately determine where each parking space is located.<br/>
+DEP: FR4
+#### 3.1.6 Functional requirement 6
+
+**FID: FR6**<br/>
+Name: Create polygons<br/>
+DESC: Create polygons based on coordinates provided for each parking space.<br/>
+RAT: In order to determine the area that must be examined for each parking space.
+DEP: FR5
+#### 3.1.7 Functional requirement 7
+
+**FID: FR7**<br/>
+Name: Determine if space is available or unavailable<br/>
+DESC: Aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaasaaaaaa.<br/>
+DEP: FR6
+#### 3.1.8 Functional requirement 8
+
+**FID: FR8**<br/>
+Name: Check parking<br/>
+DESC: For all parking spaces in the parking list, the system must determine if a parking space is available or unavailable.
+RAT: In order to determine if a parking space is empty or in use.<br/>
+DEP: FR7
+#### 3.1.9 Functional requirement 9
+
+
+
+
+
