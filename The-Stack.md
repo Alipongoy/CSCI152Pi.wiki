@@ -11,17 +11,13 @@
 
 We are using the industry standard of HTML / CSS / JavaScript. HTML is our skeleton, CSS is our skin, and JavaScript is our muscle.
 
-<a name="Website backEnd" />
+<a name="Middleware" />
 
-## Website BACK-END: MongoDB, Express.js, Node.js
+## Middleware: MySQL, PHP, Small amount of Python
 
 ![](https://trainingprdcdnendpoint.azureedge.net/Images/nodejs-520.jpg)
 
-MongoDB is our database. We chose it because it is typically used with Node.js and Express.js so we knew we would have plenty of tutorials to refer to. 
-
-Node.js is our server technology that allows us to use JavaScript to write the back-end. We chose Node.js because most of the group was only familiar with 1 language and we wanted to limit the number of technologies that we had to learn. Since we are already using JavaScript for the front-end, why not also use it for the back-end? We figured that since HTML and CSS were so easy to learn that the only real challenge would be to learn JavaScript. 
-
-Express.js is our framework. The best part about Express.js is that it is a minimalist framework. It does virtually nothing for you so you are more likely to understand how your code is functioning under the hood. It is a great first framework for those trying to get into web development.
+On a raspberry pi we are hosting a MySQL database for holding all of the data on the ids for the parking lots and then with push and view PHP files. Using push.php to update the server from the backend using a python script push.py. Using view.php to pull the parking spot information from the database middleware using an ajax call in locations.js to get a json data structure from the database.
 
 <a name="hardware" />
 
