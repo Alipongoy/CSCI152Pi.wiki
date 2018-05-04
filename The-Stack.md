@@ -1,5 +1,5 @@
 1. <a href="#Website frontEnd">Website frontEnd</a>
-1. <a href="#Website backEnd">Website backEnd</a>
+1. <a href="#Middleware">Middleware</a>
 1. <a href="#hardware">Hardware</a>
 1. <a href="#backEnd">backEnd</a>
 
@@ -15,7 +15,7 @@ We are using the industry standard of HTML / CSS / JavaScript. HTML is our skele
 
 ## Middleware: MySQL, PHP, Small amount of Python
 
-![](https://trainingprdcdnendpoint.azureedge.net/Images/nodejs-520.jpg)
+![](http://www.tangleskills.com/wp-content/uploads/pm.png)
 
 On a raspberry pi we are hosting a MySQL database for holding all of the data on the ids for the parking lots and then with push and view PHP files. Using push.php to update the server from the backend using a python script push.py. Using view.php to pull the parking spot information from the database middleware using an ajax call in locations.js to get a json data structure from the database.
 
