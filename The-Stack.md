@@ -37,3 +37,5 @@ We are using Python and Open CV as our back end for our camera.
 <a name="testing" />
 
 ## Testing Frameworks:
+![](https://www.cypress.io/img/logo-dark.4e8064a6.png)
+![](http://coreyms.com/wp-content/uploads/2017/08/Python-Unit-Testing.png)
