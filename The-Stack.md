@@ -6,11 +6,15 @@
 
 <a name="Website frontEnd" />
 
-## Website FRONT-END: CSS3, HTML5, & JavaScript
+## Website FRONT-END: CSS3, HTML5, JavaScript, & jQuery
 
 ![](https://i.pinimg.com/originals/68/38/43/683843d451f6eabfa2eb14f6d50a9b7a.jpg)
 
 We are using the industry standard of HTML / CSS / JavaScript. HTML is our skeleton, CSS is our skin, and JavaScript is our muscle.
+
+![](https://logoeps.com/wp-content/uploads/2011/08/jquery-logo.jpg)
+
+We are using jQuery for HTML document traversing, event handling, animating, and Ajax interactions for rapid web development. jQuery is however not a language, but well written JavaScript code.
 
 <a name="Middleware" />
 
@@ -38,4 +42,9 @@ We are using Python and Open CV as our back end for our camera.
 
 ## Testing Frameworks:
 ![](https://www.cypress.io/img/logo-dark.4e8064a6.png)
+
+We are Cypress as our FrontEnd testing framework.
+
 ![](http://coreyms.com/wp-content/uploads/2017/08/Python-Unit-Testing.png)
+
+We are using Python's build in testing framework Unit Test, to test our BackEnd.
