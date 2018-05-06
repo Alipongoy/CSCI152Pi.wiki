@@ -1,7 +1,7 @@
-1. <a href="#Website frontEnd">Website frontEnd</a>
+1. <a href="#Website frontEnd">FrontEnd</a>
 1. <a href="#Middleware">Middleware</a>
 1. <a href="#hardware">Hardware</a>
-1. <a href="#backEnd">backEnd</a>
+1. <a href="#backEnd">BackEnd</a>
 
 <a name="Website frontEnd" />
 
