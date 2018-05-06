@@ -1,6 +1,8 @@
 1. <a href="#introduction">Introduction</a>
 1. <a href="#characteristics">Software characteristics</a>
 3. <a href="#requirements">Software requirements</a>
+4. <a href="#uml">UML Diagrams</a>
+
 
 <a name="introduction"/>
 
@@ -107,6 +109,13 @@ Name: Push to front-end.<br/>
 DESC: Parking spaces space, lot, genId, and isOpen attributes must be pushed to the front-end.
 RAT: In order to determine if a parking space is empty or in use.<br/>
 DEP: FR9
+
+<a name="uml"/>
+
+## 4 UML Diagrams
+#### 4.1 Sequence Diagram
+
+![](https://s31.postimg.cc/dvtux77az/cs152_seq.png)
 
 
 
