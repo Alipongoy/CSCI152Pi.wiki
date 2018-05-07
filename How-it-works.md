@@ -6,6 +6,7 @@ The Parking Simulation System is intended to allow for easy management of large 
 To do so users will access the Parking Simulation System website to search for a lot or building on the Fresno State campus.
 ![](https://i.imgur.com/cyosA8V.png)
 ![](https://i.imgur.com/q2gXaOR.png)
+![](https://i.imgur.com/surMOvw.png)
 
 run through of the website
 ## The BackEnd
