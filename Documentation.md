@@ -2,6 +2,7 @@
 1. <a href="#characteristics">Software characteristics</a>
 3. <a href="#requirements">Software requirements</a>
 4. <a href="#uml">UML Diagrams</a>
+5. <a href="#test">Testing</a>
 
 
 <a name="introduction"/>
@@ -117,7 +118,6 @@ DEP: FR9
 
 ![](https://s31.postimg.cc/dvtux77az/cs152_seq.png)
 
+<a name="introduction"/>
 
-
-
-
+![](https://s31.postimg.cc/ezjjdb20r/tests_cs152_project.png)
