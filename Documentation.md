@@ -27,7 +27,7 @@ The Parking Simulation System is intended to allow for easy management of large 
 ### 2.3 System Functionality
 The PDS uses an Arducam (OV5647) to detect available and unavailable parking spaces. Images obtained from the camera along with specific information about the location of each parking space will be processed by a Raspberry Pi 3 to determine if a parking space is available or unavailable. This information will then be forwarded to a web application which, in turn, will graphically display the parking lot to the user by utilizing a Google API.
 
-![](https://s9.postimg.cc/ao3x4wqz3/workflow.png)
+![](https://s31.postimg.cc/ljqwxbd4b/Screen_Shot_2018-05-07_at_12.13.11_PM.png)
 ###### Figure 1-Communication Flow 
 
 ### 2.4 System Constraints
