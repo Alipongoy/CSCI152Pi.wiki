@@ -118,6 +118,10 @@ DEP: FR9
 
 ![](https://s31.postimg.cc/dvtux77az/cs152_seq.png)
 
+#### 4.1 Class Diagram
+
+![](https://s31.postimg.cc/nx49aq7cb/Screen_Shot_2018-05-07_at_10.37.23_AM.png)
+
 <a name="test"/>
 
 ## 1 Tests
