@@ -36,15 +36,15 @@ Raspberry Pi's are quite powerful hardware and supply a good base for many appli
 ## BACKEND: Python, CV2
 ![](http://1.bp.blogspot.com/-QSMSic3f_j8/TbwFSb4fJAI/AAAAAAAAAKk/zMNELOGe1_E/s1600/logoweblarge640_480.png)
 
-We are using Python and Open CV as our back end for our camera.
+We are using Python and Open CV as our back end for our camera. We are using OpenCV because it is a library of functions mainly aimed at real-time computer vision. We are using Canny Edge Detection to determine if a space is available or taken.
 
 <a name="testing" />
 
 ## Testing Frameworks:
 ![](https://www.cypress.io/img/logo-dark.4e8064a6.png)
 
-We are Cypress as our FrontEnd testing framework.
+We are Cypress, a Javascript End to End testing framework as our FrontEnd testing framework, for writing and automating UI tests.
 
 ![](http://coreyms.com/wp-content/uploads/2017/08/Python-Unit-Testing.png)
 
-We are using Python's build in testing framework Unit Test, to test our BackEnd.
+We are using Python's build in testing framework Unit Test. we are using it to test Coverage and unit testing for our Back End.
