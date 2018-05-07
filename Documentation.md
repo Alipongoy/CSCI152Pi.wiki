@@ -120,5 +120,5 @@ DEP: FR9
 
 <a name="test"/>
 
-## 1 Introduction
+## 1 Tests
 ![](https://s31.postimg.cc/ezjjdb20r/tests_cs152_project.png)
